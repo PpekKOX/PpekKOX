@@ -62,7 +62,7 @@ Software developer, day in and day out learning to solve new problems, which hop
 ###
 
 - **[Visualizer](https://github.com/PpekKOX/Visualizer)** [![GitHub stars](https://img.shields.io/github/stars/PpekKOX/Visualizer?style=flat&color=gold)](https://github.com/morluto/rea) - Animate different Algorithms and their code behaviour.
-- **[YTMP3](https://github.com/PpekKOX/YT-To-Mp3)** [![GitHub stars](https://img.shields.io/github/stars/PpekKOX/YT-To-Mp3?style=flat&color=gold)](https://github.com/morluto/rea) - Animate different Algorithms and their code behaviour.
+- **[YTMP3](https://github.com/PpekKOX/YT-To-Mp3)** [![GitHub stars](https://img.shields.io/github/stars/PpekKOX/YT-To-Mp3?style=flat&color=gold)](https://github.com/morluto/rea) - Easily download YouTube videos as MP3 / WAV.
 
 
 ###
